@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "冰塊的私人書房",
+  "short_name": "小房間",
+  "description": "My Little Room 私人書房",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17263c",
+  "theme_color": "#17263c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
