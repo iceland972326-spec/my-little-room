@@ -1,6 +1,6 @@
 /* Isolated scope: /app/ only. No personal data or third-party API responses cached. */
 const PREFIX='my-little-room-app-shell-';
-const CACHE=PREFIX+'v1';
+const CACHE=PREFIX+'v0.9.17';
 const base=self.registration.scope;
 const entry=new URL('index.html',base).href;
 const assetNames=['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
