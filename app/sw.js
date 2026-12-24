@@ -1,9 +1,9 @@
 /* Isolated scope: /app/ only. No personal data or third-party API responses cached. */
 const PREFIX='my-little-room-app-shell-';
-const CACHE=PREFIX+'v0.9.17';
+const CACHE=PREFIX+'v0.9.18';
 const base=self.registration.scope;
 const entry=new URL('index.html',base).href;
-const assetNames=['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const assetNames=['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','manifest-v918.webmanifest','icon-180-v918.png','icon-192-v918.png','icon-512-v918.png'];
 const assets=assetNames.map(p=>new URL(p,base).href);
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
